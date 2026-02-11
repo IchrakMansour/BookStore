@@ -42,7 +42,7 @@ class CartServiceTest {
     private UserRepository userRepository;
 
     @InjectMocks
-    private CartService cartService;
+    private CartServiceImpl cartService;
 
     private User user;
     private Book book;

@@ -1,7 +1,6 @@
 package com.bookstore.model;
 
 import jakarta.persistence.*;
-import jakarta.validation.constraints.Min;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -27,7 +26,6 @@ public class CartItem {
     @JoinColumn(name = "book_id", nullable = false)
     private Book book;
 
-    @Min(value = 1, message = "Quantity must be at least 1")
     @Column(nullable = false)
     @Builder.Default
     private Integer quantity = 1;
